@@ -1,0 +1,27 @@
+<?php
+/**
+ * @var Laminas\View\Renderer\PhpRenderer $this;
+ */
+?>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <?= $this->headMeta()
+        ->appendName('viewport', 'width=device-width, initial-scale=1.0')
+        ->appendHttpEquiv('X-UA-Compatible', 'IE=edge')
+    ?>
+    <?= $this->headLink()->appendStylesheet($this->basePath('css/Login/styleLogin.css'))
+                        ->appendStylesheet($this->basePath('css/bootstrap.min.css'))
+    ?>
+    
+    <?= $this->headTitle('Procesos de Datos')->setSeparator(' - ')->setAutoEscape(false) ?>
+</head>
+<body>
+    <div class="header">
+    </div>
+    <div class="body">
+        <?= $this->partial('/application/login/viewLogin.phtml'); ?>
+        <?= $this->inlineScript()->prependFile($this->basePath('js/bootstrap.bundle.min.js')) ?>
+    </div>
+</body>
+</html>

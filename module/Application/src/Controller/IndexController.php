@@ -11,8 +11,15 @@ class IndexController extends AbstractActionController
 {
     public function indexAction()
     {
-        return new ViewModel([
-            'mensaje' => 'Bienvenido al Mini Banco Digital'
-        ]);
+        $view = new ViewModel();
+        $view->setTemplate('application/login/viewLogin');
+        return $view;
+    }
+
+    public function registroAction()
+    {
+        $view = new ViewModel();
+        $view->setTemplate('application/login/viewRegistro');
+        return $view;
     }
 }

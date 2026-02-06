@@ -13,5 +13,9 @@
  */
 
 return [
-    // ...
+    'db' => [
+        'driver' => 'Pdo_Mysql',  // o 'Pdo_Pgsql' para PostgreSQL
+        'database' => 'minibank',
+        'charset' => 'utf8mb4',
+    ],
 ];

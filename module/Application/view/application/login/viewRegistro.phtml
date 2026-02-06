@@ -3,6 +3,61 @@
  * @var Laminas\View\Renderer\PhpRenderer $this;
  */
 ?>
-<div>
+<div class="conteiner">
     <h1>Crea tu cuenta</h1>
+    <form class="row g-3" href="<?= $this->url('application', ['action' => 'index']) ?>">
+        <div class = "col-md-6">
+            <label for ="inputPrimerNombre" class = "form-label">Primer Nombre<spand style="text-danger">*</spand></label>
+            <input type="text" name="p_nombre" class="form-control" id="imputPrimerNombre" required>
+        </div>
+        <div class = "col-md-6">
+            <label for ="inputSegundoNombre" class = "form-label">Segundo Nombre</label>
+            <input type="text" name="s_nombre" class="form-control" id="imputSegundoNombre">
+        </div>
+        <div class = "col-md-6">
+            <label for ="inputPrimerApellido" class = "form-label">Primer Apellido<spand style="text-danger">*</spand></label>
+            <input type="text" name="p_apellido" class="form-control" id="imputPrimerApellido" required>
+        </div>
+        <div class = "col-md-6">
+            <label for ="inputSegundoApellido" class = "form-label">Segundo Apellido</label>
+            <input type="text" name="s_apellido" class="form-control" id="imputSegundoApellido">
+        </div>
+        <div class = "col-md-6">
+            <label for ="inputRun" class = "form-label">RUN<spand style="text-danger">*</spand></label>
+            <input type="text" class="form-control" id="imputRun" required>
+        </div>
+        <div class="col-md-6">
+            <label for="inputEmail" class="form-label">Email<spand style="text-danger">*</spand></label>
+            <input type="email" class="form-control" id="inputEmail" required>
+        </div>
+        <div class="col-md-6">
+            <label for="inputPassword4" class="form-label">Password<spand style="text-danger">*</spand></label>
+            <input type="password" class="form-control" id="inputPassword" required>
+        </div>
+        <div class="col-12">
+            <label for="inputDireccion" class="form-label">Direccion<spand style="text-danger">*</spand></label>
+            <input type="text" class="form-control" id="inputDireccion" required>
+        </div>
+        <div class="col-12">
+            <label for="inputDireccion2" class="form-label">Direccion 2</label>
+            <input type="text" class="form-control" id="inputDireccion2" placeholder="Departamento, casa, studio">
+        </div>
+        <!--
+        <div class="col-md-4">
+            <label for="inputRegion" class="form-label">Region<spand style="text-danger">*</spand></label>
+            <select id="region" name="id_region" class="form_select" required>
+                <option value="">Selecciona una opcion: </option>
+            </select>
+        </div>
+        <div class="col-md-4">
+            <label for="inputComuna" class="form-label">Comuna<spand style="text-danger">*</spand></label>
+            <select id="inputComuna" name="" class="form-select" required>
+                <option value="">Seleccione una opcion: </option>
+            </select>
+        </div>
+        -->
+        <div class="col-12">
+            <button type="submit" class="btn btn-primary">Registrarte</button>
+        </div>
+    </form>
 </div>
